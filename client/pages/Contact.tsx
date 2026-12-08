@@ -18,7 +18,7 @@ export default function Contact() {
     const newErrors: Record<string, string> = {};
 
     if (!formData.name.trim()) {
-      newErrors.name = "Name is required";
+      newErrors.name = "Name is Required";
     }
 
     if (!formData.email.trim()) {
@@ -28,11 +28,11 @@ export default function Contact() {
     }
 
     if (!formData.subject.trim()) {
-      newErrors.subject = "Subject is required";
+      newErrors.subject = "Subject is Required";
     }
 
     if (!formData.message.trim()) {
-      newErrors.message = "Message is required";
+      newErrors.message = "Message is Required";
     }
 
     return newErrors;
