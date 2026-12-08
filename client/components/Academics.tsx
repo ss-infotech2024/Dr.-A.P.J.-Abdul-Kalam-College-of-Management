@@ -29,11 +29,11 @@ export default function AcademicsPage() {
   ];
 
   const feeCards = [
-    {
-      year: "2024 - 2025",
-      desc: "Academic Year 2024 - 2025 Fees Details",
-      pdf: "/ADMISSION FEE 2024-2025.pdf",
-    },
+    // {
+    //   year: "2024 - 2025",
+    //   desc: "Academic Year 2024 - 2025 Fees Details",
+    //   pdf: "/ADMISSION FEE 2024-2025.pdf",
+    // },
     {
       year: "2025 - 2026",
       desc: "Academic Year 2025 - 2026 Fees Details",
@@ -43,6 +43,11 @@ export default function AcademicsPage() {
       year: "2026 - 2027",
       desc: "Academic Year 2026 - 2027 Fees Details",
       pdf: "/ADMISSION FEE NOTICE 2026-27.pdf",
+    },
+    {
+      year: "2027 - 2028",
+      desc: "Academic Year 2027 - 2028 Fees Details",
+      pdf: "/ADMISSION FEES/academicyear2728.png",
     },
   ];
 
